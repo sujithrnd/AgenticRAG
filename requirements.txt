@@ -1,0 +1,23 @@
+# Core app
+streamlit>=1.32.0
+
+# Agno framework
+agno[openai]==2.3.19
+exa_py
+
+# Vector database
+chromadb==0.5.4
+# OpenAI (for embeddings)
+#openai==0.28.1
+tiktoken>=0.6.0
+
+# LangChain utilities (PDF, Web loaders, splitting)
+langchain>=0.1.16
+langchain-community>=0.0.34
+#langchain-text-splitters
+# PDF parsing
+pypdf>=4.2.0
+
+# Web scraping support
+beautifulsoup4>=4.12.3
+requests>=2.31.0
