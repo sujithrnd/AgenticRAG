@@ -9,6 +9,8 @@ AI-powered **Agentci RAG** designed to autonomous agent decision-making to dynam
 • Applied Agentic AI design patterns (Tool Use, ReAct, Planning) to orchestrate intelligent retrieval workflows
 • Architected the solu
 
+**User Interface**
+![alt text](image.png)
 
 ## 🛠️ Installation Guide
 
