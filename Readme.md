@@ -9,6 +9,11 @@ AI-powered **Agentci RAG** designed to autonomous agent decision-making to dynam
 • Applied Agentic AI design patterns (Tool Use, ReAct, Planning) to orchestrate intelligent retrieval workflows
 • Architected the solu
 
+
+**Flow Diagram""
+https://www.deepchecks.com/wp-content/uploads/2024/12/img-vector-database.jpg
+
+
 **User Interface**
 ![alt text](image.png)
 
