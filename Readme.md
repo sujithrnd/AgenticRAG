@@ -11,7 +11,8 @@ AI-powered **Agentci RAG** designed to autonomous agent decision-making to dynam
 
 
 **Flow Diagram**
-https://www.deepchecks.com/wp-content/uploads/2024/12/img-vector-database.jpg
+![Uploading agentciRag.jpg…]()
+
 
 
 **User Interface**
