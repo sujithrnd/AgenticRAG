@@ -11,7 +11,8 @@ AI-powered **Agentci RAG** designed to autonomous agent decision-making to dynam
 
 
 **Flow Diagram**
-![Uploading agentciRag.jpg…]()
+
+![agentciRag](https://github.com/user-attachments/assets/916423e0-7a35-4179-a8be-31a8b94563d3)
 
 
 
